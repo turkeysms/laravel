@@ -1,0 +1,32 @@
+{
+    "name": "turkeysms/laravel",
+    "description": "TurkeySMS API V4 Official Laravel Package",
+    "keywords": ["sms", "turkeysms", "laravel", "api", "otp"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "TurkeySMS Team",
+            "email": "support@turkeysms.com.tr"
+        }
+    ],
+    "require": {
+        "php": ">=8.0",
+        "illuminate/support": "^8.0|^9.0|^10.0|^11.0",
+        "guzzlehttp/guzzle": "^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "TurkeySms\\Laravel\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "TurkeySms\\Laravel\\TurkeySmsServiceProvider"
+            ],
+            "aliases": {
+                "TurkeySms": "TurkeySms\\Laravel\\Facades\\TurkeySms"
+            }
+        }
+    }
+}
