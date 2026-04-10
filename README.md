@@ -1,10 +1,6 @@
 # TurkeySMS Laravel Package (Official) 🚀
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/turkeysms/laravel.svg?style=flat-square)](https://packagist.org/packages/turkeysms/laravel)
-[![Total Downloads](https://img.shields.io/packagist/dt/turkeysms/laravel.svg?style=flat-square)](https://packagist.org/packages/turkeysms/laravel)
-[![License](https://img.shields.io/packagist/l/turkeysms/laravel.svg?style=flat-square)](https://packagist.org/packages/turkeysms/laravel)
-
-Integrate **TurkeySMS API V4** into your Laravel application seamlessly. This official package provides a clean, elegant syntax for sending SMS, OTP, and managing your TurkeySMS account.
+Integrate **TurkeySMS API V4** into your Laravel application seamlessly. This official package provides a clean, elegant syntax for sending SMS, OTP, and managing your TurkeySMS account. Featuring Facade support and Auto-Discovery.
 
 ## 🛠 Installation
 
